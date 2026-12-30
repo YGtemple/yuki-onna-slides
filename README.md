@@ -2,6 +2,8 @@
 
 我把雪女的故事做成适合中文讲述的演示稿，在网页放映画面之外，也保留可以继续编辑的 PowerPoint 版本。
 
+**[放映演讲稿](https://ygtemple.github.io/yuki-onna-slides/)**
+
 ## 从这里开始
 
 | 文件或目录 | 内容 |
